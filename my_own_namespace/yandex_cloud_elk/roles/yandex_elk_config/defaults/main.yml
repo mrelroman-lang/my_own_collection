@@ -1,0 +1,4 @@
+---
+elk_config_path: "/tmp/test_file.txt"
+elk_config_content: "ПрЮвет волку!"
+elk_config_mode: "0644"

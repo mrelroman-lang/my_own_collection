@@ -1,0 +1,16 @@
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+- Roman Rel
+description: Collection for ELK configuration on Yandex Cloud with custom module and role
+license: GPL-3.0+
+tags:
+  - elk
+  - yandex-cloud
+  - configuration
+  - custom-module
+repository: https://github.com/mrelroman-lang/my_own_namespace.yandex_cloud_elk
+issues: https://github.com/mrelroman-lang/my_own_namespace.yandex_cloud_elk/issues
+homepage: https://github.com/mrelroman-lang/my_own_collection
+readme: README.md

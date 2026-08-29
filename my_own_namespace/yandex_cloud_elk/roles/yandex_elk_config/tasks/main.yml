@@ -1,0 +1,6 @@
+---
+- name: Create a configuration file via custom module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ elk_config_path }}"
+    content: "{{ elk_config_content }}"
+    mode: "{{ elk_config_mode }}"
